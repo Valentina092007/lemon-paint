@@ -4,3 +4,11 @@ A simple, minimalistic paint editor
 - Supports PNG, JPG and BMP image formats
 - Draw option: only black colour
 - Add Text function not working well
+
+## Packaging with PyInstaller
+
+To install PyInstaller:
+pip install pyinstaller
+
+To create an executable (Windows example):
+pyinstaller python_lemon_paint.py
